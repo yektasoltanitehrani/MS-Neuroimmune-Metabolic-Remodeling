@@ -1,0 +1,17 @@
+Subtype,Analysis,Pathway,Gene_Coverage,NES,FDR,Status
+AS_Homeo,Main,Oxidative Phosphorylation,116,-2.2161190879770136,0.0,Significant
+AS_Homeo,Main,Fatty Acid Metabolism,73,-1.7102229157886404,0.00845399078094218,Significant
+AS_Homeo,Sensitivity,Oxidative Phosphorylation,114,-2.249494118840865,0.0,Significant
+AS_Homeo,Sensitivity,Fatty Acid Metabolism,75,-1.5792392256109813,0.024072672218016657,Significant
+AS_Homeo,Main_Common,Oxidative Phosphorylation,111,-2.230298388594528,0.0,Significant
+AS_Homeo,Main_Common,Fatty Acid Metabolism,73,-1.6969061916442991,0.010414812177318853,Significant
+AS_Homeo,Sensitivity_Common,Oxidative Phosphorylation,111,-2.2869555666539916,0.0,Significant
+AS_Homeo,Sensitivity_Common,Fatty Acid Metabolism,73,-1.6216414382683018,0.020660142079806532,Significant
+AS_stress,Main,Oxidative Phosphorylation,10,,,Not tested
+AS_stress,Main,Fatty Acid Metabolism,16,-1.3518148248340602,0.2651241262954929,Not significant
+AS_stress,Sensitivity,Oxidative Phosphorylation,11,,,Not tested
+AS_stress,Sensitivity,Fatty Acid Metabolism,16,-1.3039294895264537,0.2217329614951808,Not significant
+AS_stress,Main_Common,Oxidative Phosphorylation,10,,,Not tested
+AS_stress,Main_Common,Fatty Acid Metabolism,16,-1.3987061922885493,0.19848414539829853,Not significant
+AS_stress,Sensitivity_Common,Oxidative Phosphorylation,10,,,Not tested
+AS_stress,Sensitivity_Common,Fatty Acid Metabolism,16,-1.343828555148165,0.28888034844991034,Not significant

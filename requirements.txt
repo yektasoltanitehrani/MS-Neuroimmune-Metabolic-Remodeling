@@ -1,0 +1,14 @@
+# Direct Python dependencies inferred from the supplied notebooks.
+# Versions are not pinned because the Jupyter kernel package inventory was not supplied.
+scanpy
+anndata
+numpy
+pandas
+scipy
+matplotlib
+statsmodels
+gseapy
+h5py
+requests
+jupyterlab
+ipykernel

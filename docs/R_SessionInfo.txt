@@ -1,0 +1,24 @@
+R version 4.6.2 (2026-10-29)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 22.04.5 LTS
+
+Matrix products: default
+BLAS/LAPACK: ~/miniforge3/envs/ms_r/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8    LC_NUMERIC=C            LC_TIME=az_IR          
+ [4] LC_COLLATE=en_US.UTF-8  LC_MONETARY=az_IR       LC_MESSAGES=en_US.UTF-8
+ [7] LC_PAPER=az_IR          LC_NAME=C               LC_ADDRESS=C           
+[10] LC_TELEPHONE=C          LC_MEASUREMENT=az_IR    LC_IDENTIFICATION=C    
+
+time zone: Asia/Tehran
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_5.0.0 limma_4.0.0
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.2 splines_4.6.2  statmod_1.5.2 

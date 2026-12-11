@@ -1,0 +1,36 @@
+# Raw data and local state
+*.h5ad
+*.h5
+*.hdf5
+*.rds
+*.RData
+.Rhistory
+*.Rhistory
+R_History.txt
+*.zip
+*.tar
+*.gz
+*.mtx
+*.fastq
+*.bam
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+code_backup/
+data/*
+!data/README.md
+results/reconstructed/
+# Do not publish donor-/spot-level intermediate data by default
+results/*pseudobulk*
+results/*Metadata.csv
+results/*metadata.csv
+results/*logCPM.csv
+results/*_Donor_*.csv
+results/*_Donor_Counts.csv
+results/*_Subtype_Counts.csv
+results/*_Subtype_Percentages.csv
+results/*_Subtype_Proportions.csv
+results/*_Scores.csv
+results/*.rnk
+results/*.gmt
