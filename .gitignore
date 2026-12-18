@@ -34,3 +34,47 @@ results/*_Subtype_Proportions.csv
 results/*_Scores.csv
 results/*.rnk
 results/*.gmt
+
+# Extended project ignore rules
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Large datasets
+data/
+raw_data/
+*.h5ad
+*.h5
+*.hdf5
+*.parquet
+*.fastq
+*.fastq.gz
+*.bam
+*.cram
+*.mtx
+*.mtx.gz
+
+# Model binaries and intermediate files
+*.joblib
+*.pkl
+*.pickle
+*.npz
+*.npy
+
+# Local environments and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.partial
+.DS_Store
+Thumbs.db
